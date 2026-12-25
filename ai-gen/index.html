@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ai-gen · AI 生成的网页与游戏</title>
+<style>
+  :root{color-scheme:dark}
+  *{box-sizing:border-box}
+  body{margin:0;font-family:system-ui,-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;background:#0e1620;color:#e8eef4}
+  header{padding:56px 24px 24px;text-align:center}
+  h1{margin:0;font-size:40px;letter-spacing:.02em}
+  header p{color:#9db2c3;margin:12px 0 0}
+  main{max-width:960px;margin:0 auto;padding:24px;display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:20px}
+  .card{background:#16222f;border:1px solid #24384c;border-radius:16px;padding:24px}
+  .card h2{margin:0 0 6px;font-size:22px}
+  .card .en{color:#7f97ab;font-size:14px;margin-bottom:12px}
+  .card p{color:#b9c9d6;line-height:1.6;margin:0 0 20px}
+  .actions{display:flex;gap:12px;flex-wrap:wrap}
+  a.btn{display:inline-block;padding:10px 18px;border-radius:10px;text-decoration:none;font-weight:600}
+  a.play{background:#ffdb89;color:#173846}
+  a.src{border:1px solid #35506a;color:#cfe0ee}
+  footer{text-align:center;color:#62798d;padding:24px 24px 48px;font-size:14px}
+</style>
+</head>
+<body>
+<header>
+  <h1>ai-gen</h1>
+  <p>AI 生成的网页与 3D 游戏作品集</p>
+</header>
+<main>
+  <section class="card">
+    <h2>云海回响</h2>
+    <div class="en">Echoes Above</div>
+    <p>在云海孤岛间抓钩飞荡，15 分钟内收集 15 枚光种、点亮五座风印。</p>
+    <div class="actions">
+      <a class="btn play" href="games/echoes-above/dist/index.html">开始游戏</a>
+      <a class="btn src" href="games/echoes-above/">源代码</a>
+    </div>
+  </section>
+  <section class="card">
+    <h2>雪岭速降</h2>
+    <div class="en">Alpine Descent</div>
+    <p>从雪峰之巅骑行速降 9.6 公里，穿过云杉林、盘山公路，抵达山脚村庄。</p>
+    <div class="actions">
+      <a class="btn play" href="games/alpine-descent/dist/index.html">开始游戏</a>
+      <a class="btn src" href="games/alpine-descent/">源代码</a>
+    </div>
+  </section>
+</main>
+<footer>Three.js · TypeScript · Vite</footer>
+</body>
+</html>
