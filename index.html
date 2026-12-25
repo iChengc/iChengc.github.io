@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>iChengc · AI 生成的网页与游戏</title>
+<meta name="description" content="iChengc 的个人主页：AI 生成的网页与 3D 游戏作品集，包括云海回响与雪岭速降。">
+<link rel="icon" href="https://github.com/iChengc.png">
+<style>
+  :root{
+    --bg:#0b1220; --panel:#121d2e; --panel2:#16253a; --line:#24384f;
+    --text:#eaf1f8; --muted:#9db2c6; --gold:#ffdb89; --cyan:#6fd3e7; --orange:#ff7a45;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:var(--bg);color:var(--text);
+    font-family:system-ui,-apple-system,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif}
+  a{color:inherit}
+  .glow{position:fixed;inset:0;pointer-events:none;z-index:0;
+    background:
+      radial-gradient(720px 420px at 18% -6%,rgba(111,211,231,.20),transparent 62%),
+      radial-gradient(680px 420px at 86% 4%,rgba(255,219,137,.14),transparent 62%),
+      radial-gradient(900px 560px at 50% 108%,rgba(255,122,69,.10),transparent 62%)}
+  header.nav{position:sticky;top:0;z-index:10;backdrop-filter:blur(14px);
+    background:rgba(11,18,32,.72);border-bottom:1px solid rgba(36,56,79,.7)}
+  .nav-in{max-width:1080px;margin:0 auto;padding:14px 24px;display:flex;align-items:center;gap:16px}
+  .brand{display:flex;align-items:center;gap:10px;font-weight:700;text-decoration:none}
+  .brand img{width:32px;height:32px;border-radius:50%;border:1px solid var(--line)}
+  nav.links{margin-left:auto;display:flex;gap:22px}
+  nav.links a{color:var(--muted);text-decoration:none;font-size:15px}
+  nav.links a:hover{color:var(--text)}
+  main{position:relative;z-index:1;max-width:1080px;margin:0 auto;padding:0 24px}
+  section{padding:72px 0 8px}
+  .hero{text-align:center;padding:88px 0 40px}
+  .hero img.avatar{width:104px;height:104px;border-radius:50%;border:2px solid var(--line);
+    box-shadow:0 18px 50px rgba(0,0,0,.45)}
+  .hero h1{font-size:52px;margin:22px 0 8px;letter-spacing:.01em}
+  .hero .tag{font-size:20px;color:var(--gold);margin:0 0 14px}
+  .hero .sub{color:var(--muted);line-height:1.75;max-width:640px;margin:0 auto 30px}
+  .actions{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+  .btn{display:inline-block;padding:12px 22px;border-radius:12px;text-decoration:none;font-weight:650;
+    transition:transform .15s ease,box-shadow .15s ease}
+  .btn:hover{transform:translateY(-2px)}
+  .btn.primary{background:linear-gradient(135deg,var(--gold),#ffc46b);color:#173846;
+    box-shadow:0 10px 30px rgba(255,196,107,.25)}
+  .btn.ghost{border:1px solid var(--line);color:#cfe0ee;background:rgba(18,29,46,.6)}
+  h2.sec{font-size:30px;margin:0 0 8px}
+  p.sec-sub{color:var(--muted);margin:0 0 28px;line-height:1.7}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:22px}
+  .card{background:linear-gradient(180deg,var(--panel2),var(--panel));border:1px solid var(--line);
+    border-radius:20px;overflow:hidden;transition:transform .18s ease,border-color .18s ease}
+  .card:hover{transform:translateY(-4px);border-color:#35506a}
+  .card img.cover{width:100%;aspect-ratio:16/9;object-fit:cover;display:block}
+  .card .body{padding:22px}
+  .card h3{margin:0 0 4px;font-size:23px}
+  .card .en{color:#7f97ab;font-size:14px;margin-bottom:12px}
+  .card p{color:#b9c9d6;line-height:1.7;margin:0 0 18px}
+  .tags{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:20px}
+  .tag-chip{font-size:12.5px;color:var(--cyan);border:1px solid rgba(111,211,231,.35);
+    padding:4px 10px;border-radius:999px}
+  .card .actions{justify-content:flex-start}
+  .about{background:rgba(18,29,46,.65);border:1px solid var(--line);border-radius:20px;padding:28px}
+  .about p{color:#c3d3e2;line-height:1.85;margin:0 0 14px}
+  .about p:last-child{margin-bottom:0}
+  footer{position:relative;z-index:1;text-align:center;color:#62798d;padding:56px 24px 44px;font-size:14px}
+  footer a{color:#8fb3cc;text-decoration:none}
+  @media (max-width:640px){
+    .hero{padding-top:56px}.hero h1{font-size:40px}
+    nav.links{gap:14px} section{padding-top:52px}
+  }
+</style>
+</head>
+<body>
+<div class="glow"></div>
+
+<header class="nav">
+  <div class="nav-in">
+    <a class="brand" href="#home"><img src="https://github.com/iChengc.png" alt="iChengc">iChengc</a>
+    <nav class="links">
+      <a href="#home">主页</a>
+      <a href="#works">作品</a>
+      <a href="#about">关于</a>
+      <a href="https://github.com/iChengc">GitHub</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="hero" id="home">
+    <img class="avatar" src="https://github.com/iChengc.png" alt="iChengc 头像">
+    <h1>iChengc</h1>
+    <p class="tag">AI 生成的网页与 3D 游戏</p>
+    <p class="sub">这里收藏我用 AI 做的网页和游戏。每个作品都可以在浏览器里直接打开游玩，源代码也全部公开在 GitHub 上。</p>
+    <div class="actions">
+      <a class="btn primary" href="#works">看看作品</a>
+      <a class="btn ghost" href="https://github.com/iChengc/ai-gen">ai-gen 仓库</a>
+    </div>
+  </section>
+
+  <section id="works">
+    <h2 class="sec">作品</h2>
+    <p class="sec-sub">收录在 <a href="/ai-gen/" style="color:var(--cyan)">ai-gen</a> 作品集里，后续新网页和新游戏会继续加进来。</p>
+    <div class="grid">
+      <article class="card">
+        <img class="cover" src="/ai-gen/games/echoes-above/review/title.jpg" alt="云海回响标题画面" loading="lazy">
+        <div class="body">
+          <h3>云海回响</h3>
+          <div class="en">Echoes Above</div>
+          <p>在云海孤岛间抓钩飞荡，15 分钟内收集 15 枚光种、点亮五座风印。</p>
+          <div class="tags"><span class="tag-chip">3D</span><span class="tag-chip">Three.js</span><span class="tag-chip">TypeScript</span></div>
+          <div class="actions">
+            <a class="btn primary" href="/ai-gen/games/echoes-above/dist/index.html">开始游戏</a>
+            <a class="btn ghost" href="https://github.com/iChengc/ai-gen/tree/main/games/echoes-above">源代码</a>
+          </div>
+        </div>
+      </article>
+      <article class="card">
+        <img class="cover" src="/ai-gen/games/alpine-descent/review/title.jpg" alt="雪岭速降标题画面" loading="lazy">
+        <div class="body">
+          <h3>雪岭速降</h3>
+          <div class="en">Alpine Descent</div>
+          <p>从雪峰之巅骑行速降 9.6 公里，穿过云杉林、盘山公路，抵达山脚村庄。</p>
+          <div class="tags"><span class="tag-chip">3D</span><span class="tag-chip">Three.js</span><span class="tag-chip">TypeScript</span></div>
+          <div class="actions">
+            <a class="btn primary" href="/ai-gen/games/alpine-descent/dist/index.html">开始游戏</a>
+            <a class="btn ghost" href="https://github.com/iChengc/ai-gen/tree/main/games/alpine-descent">源代码</a>
+          </div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section id="about">
+    <h2 class="sec">关于</h2>
+    <p class="sec-sub">关于这个主页和这些作品。</p>
+    <div class="about">
+      <p>我是 iChengc。这个主页和上面的游戏都由 AI 辅助生成：游戏使用 Three.js、TypeScript 与 Vite 构建，模型、贴图、图标和特效大多由代码生成，声音经过切片与混音后内嵌，单个 HTML 文件即可离线游玩。</p>
+      <p>作品统一收录在 <a href="/ai-gen/" style="color:var(--cyan)">ai-gen</a> 仓库中。想看源码、提建议，或者只是来玩一局，都欢迎。</p>
+    </div>
+  </section>
+</main>
+
+<footer>
+  © iChengc · <a href="https://github.com/iChengc">github.com/iChengc</a> · Built with GitHub Pages
+</footer>
+</body>
+</html>
